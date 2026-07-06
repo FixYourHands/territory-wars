@@ -1,5 +1,6 @@
 #pragma once
 #include <SFML/Window.hpp>
+#include <optional>
 
 
 
@@ -9,6 +10,7 @@ private:
 	using Event = sf::Event;
 
 	const std::optional<Event>& _event;
+
 	
 	void MouseMovedEvent(const Event::MouseMoved* event);
 	void WheelScrollEvent(const Event::MouseWheelScrolled* event);
